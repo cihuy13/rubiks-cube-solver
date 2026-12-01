@@ -440,7 +440,7 @@ function ensureTables() {
 // influences the search, so two runs on one set write identical bytes.
 // Per-cube budgets (tuned on the practice set; see the build record):
 const BUDGET_FIRST = 1800000; // nodes per orientation for the first solution
-const BUDGET_IMPROVE = 1800000; // nodes per orientation per attempt to shorten
+const BUDGET_IMPROVE = 5000000; // nodes per orientation per attempt to shorten
 const BUDGET_RETRY = 6000000; // nodes per orientation for emergency retries
 
 let nodeCount = 0;
